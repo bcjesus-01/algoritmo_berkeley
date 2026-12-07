@@ -67,14 +67,3 @@ Nesse exemplo, o nó 3 (+3000 s) fica fora da média, mas também recebe o ajust
 - **Uma única rodada:** em um sistema real, a sincronização se repete periodicamente.
 - **Ajuste instantâneo:** sistemas reais corrigem o relógio aos poucos para o tempo nunca "voltar".
 
-## Documentação
-
-O arquivo [PASSO_A_PASSO.md](PASSO_A_PASSO.md) explica cada etapa do desenvolvimento, as decisões tomadas e como remontar o projeto do zero.
-
-## Estrutura
-
-```
-berkeley.c          código-fonte comentado
-PASSO_A_PASSO.md    explicação detalhada do desenvolvimento
-exemplo_saida.txt   saída do exemplo acima
-```
